@@ -2,15 +2,24 @@
 
 Personal meme assets repository for [karin-plugin-hira](https://github.com/HiraHiraHiraHira/karin-plugin-hira).
 
-## Directories
+## 分类目录（共 519 张）
 
-- `maodie/` — 耄耋（部分初始素材整理自 [哈基米德](https://www.hajimi.de/)）
-- `dagou/` — 大狗叫
-- `seal/` — 海豹
+| 目录 | 数量 | 说明 |
+| :--- | ---: | :--- |
+| `cat/` | 199 | 猫猫（各种真实猫咪、奶牛猫、猫 meme） |
+| `cartoon/` | 86 | 卡通手绘（黄豆团子、猫和老鼠、咖波、线条小动物等） |
+| `bird/` | 55 | 鸟鸟（企鹅、夜鹭、鹦鹉、鸡、鸭、鹅、鸽子等） |
+| `daimao/` | 36 | 呆猫（怪猎蓝帽艾露猫 / 呆猫） |
+| `animal/` | 30 | 动物萌宠（水獭、泰迪熊、老虎、小猪等） |
+| `maodie/` | 29 | 耄耋（圆头耄耋 / 哈气猫爹及二创） |
+| `seal/` | 28 | 海豹（竖琴海豹、胖海豹表情包） |
+| `meme/` | 23 | 抽象梗图（真人反应、影视/聊天截图、纯文字梗图） |
+| `dog/` | 18 | 狗狗（大狗叫、柴犬、博美、拉布拉多等） |
+| `anime/` | 15 | 二次元（动漫/游戏角色，如芙莉莲、初音等） |
 
 ## 日常维护（推荐流程）
 
-1. 直接在本地目录（如 `D:\AI\hira-memes`）里往对应分类文件夹拖入、删除或重命名图片（支持 `.gif / .png / .jpg / .jpeg / .webp`）。
+1. 直接在本地目录（`D:\AI\hira-memes`）里往对应分类文件夹拖入、删除或重命名图片（支持 `.gif / .png / .jpg / .jpeg / .webp`）。
 2. 双击根目录下的 `sync-memes.bat`：
    - 自动按文件头检测并修正错误后缀（避免动图 GIF 错标成 `.jpg`）；
    - 自动清理同一分类内的重复图片（SHA-256 比对）；
